@@ -1,41 +1,33 @@
 # 🌿 Projeto Naturalis
 
-Bem-vindo à documentação oficial do sistema **Naturalis**, uma aplicação mobile voltada ao comércio de produtos naturais, orgânicos e ecológicos.  
-Esta Wiki reúne todas as informações sobre o projeto, sua arquitetura, funcionalidades, requisitos e processos de manutenção.
+Bem-vindo à documentação do sistema **Naturalis**, um projeto voltado ao comércio sustentável e à integração entre produtores e consumidores de produtos naturais e orgânicos.
 
 ---
 
 ## 🧭 Índice de Páginas
 
-### 1️⃣ [Visão Geral do Projeto – Naturalis](./1-Visao-Geral-do-Projeto---Naturalis)
-Apresenta o propósito do sistema, seu contexto, público-alvo, escopo e objetivos gerais.  
-Mostra como o **Naturalis** contribui para a sustentabilidade e a conexão entre produtores e consumidores.
+### 1️⃣ [Visão Geral do Projeto](1-VisaoGeralDoProjeto)
+Resumo do propósito, público-alvo, escopo e contexto do sistema.
 
 ---
 
-### 2️⃣ [Requisitos Não Funcionais](./2-Requisitos-Nao-Funcionais)
-Define os requisitos técnicos que garantem o bom funcionamento do sistema, como **performance**, **segurança**, **escalabilidade** e **usabilidade**.
+### 2️⃣ [Requisitos Não Funcionais](2-RequisitoNaoFuncional)
+Detalhamento dos requisitos técnicos que garantem desempenho, segurança, escalabilidade e usabilidade do Naturalis.
 
 ---
 
-### 3️⃣ [Manutenção e Suporte](./3-Manutencao-e-Suporte)
-Descreve os processos de **monitoramento**, **registro de erros** e **formas de contato** com o suporte técnico do sistema.
+### 3️⃣ [Manutenção e Suporte](3-ManutencaoSuporte)
+Descrição dos procedimentos de monitoramento, backup, correção de erros e contato com suporte técnico.
 
 ---
 
-## 🧩 Estrutura Geral do Projeto
-O projeto **Naturalis** foi desenvolvido de forma colaborativa por equipes multidisciplinares, contemplando as seguintes áreas:
-
-- 🎨 **Design (UX/UI):** foco em experiência do usuário e identidade visual ecológica.  
-- 💻 **Desenvolvimento (Frontend e Backend):** implementação das funcionalidades e integração com banco de dados.  
-- ⚙️ **DevOps:** gerenciamento de builds, versões e implantação.  
-- 📋 **Gestão de Projetos:** controle de tarefas, documentação e cronograma.
-
----
-
-## 🌱 Objetivo do Sistema
-O **Naturalis** tem como missão aproximar **pequenos produtores sustentáveis** de **consumidores conscientes**, promovendo o consumo ecológico, a rastreabilidade de produtos e a conscientização ambiental.
+## 🌱 Estrutura do Projeto
+O **Naturalis** foi desenvolvido por equipes colaborativas de:
+- 🎨 **Design (UX/UI)**
+- 💻 **Desenvolvimento (Frontend e Backend)**
+- ⚙️ **DevOps**
+- 📋 **Gestão de Projetos**
 
 ---
 
-📌 *Documentação oficial do projeto Naturalis – versão 1.0*
+📘 *Documentação oficial do Projeto Naturalis – versão 1.0*
