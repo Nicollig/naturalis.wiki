@@ -7,7 +7,7 @@ Esta Wiki reúne todas as informações sobre o projeto, sua arquitetura, funcio
 
 ## 🧭 Índice de Páginas
 
-### 1️⃣ [Visão Geral do Projeto – Naturalis](1-Visão-Geral-do-Projeto-–-Naturalis)
+### 1️⃣ [Visão Geral do Projeto](Visão-Geral-do-Projeto)
 Apresenta o propósito do sistema, seu contexto, público-alvo, escopo e objetivos gerais.  
 Mostra como o **Naturalis** contribui para a sustentabilidade e a conexão entre produtores e consumidores.
 
@@ -18,7 +18,7 @@ Define os requisitos técnicos que garantem o bom funcionamento do sistema, como
 
 ---
 
-### 3️⃣ [Manutenção e Suporte](3-Manutenção-e-Suporte)
+### 3️⃣ [Manutenção e Suporte](Manutenção-e-Suporte)
 Descreve os processos de **monitoramento**, **registro de erros** e **formas de contato** com o suporte técnico do sistema.
 
 ---
